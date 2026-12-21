@@ -1,0 +1,52 @@
+{
+ "slug": "riverside-bistro-sanford-me",
+ "biz": "Riverside Bistro",
+ "detail_name": "Riverside Bistro",
+ "matched_name": "Riverside Bistro",
+ "matched_addr": "16 River St, Sanford, ME 04073",
+ "fid": null,
+ "source": "facebook-page",
+ "source_page": "https://www.facebook.com/profile.php?id=61581748375963",
+ "harvested": "2026-12-21T02:55:00-08:00",
+ "note": "GBP listing exists but shop_photos.py NOMATCH (city-window heuristic; name+addr exact match). FB Page photos tab harvested via browser lane per card acceptance; signage vision-checked 2026-12-21 \u2014 all tiles read Riverside Bistro, no foreign business. Excluded: menu screenshots, Thanksgiving graphic, logo badge.",
+ "count": 4,
+ "photos": [
+  {
+   "file": "photo-18.jpg",
+   "bytes": 26879,
+   "w": 414,
+   "h": 414,
+   "sha256": "e220edb97c385dab6131a244f853c9158f91514880df073495a6433747dfb34b",
+   "alt": "Riverside Bistro dining room with mural wall and chandelier",
+   "source_url_host": "scontent-sea5-1.xx.fbcdn.net"
+  },
+  {
+   "file": "photo-10.jpg",
+   "bytes": 22286,
+   "w": 414,
+   "h": 414,
+   "sha256": "d3de6bc625f6aadb4f5377fa4d04bcaae61a113ed9ac5844223aae41a2d9feab",
+   "alt": "A table of plates from the Riverside Bistro kitchen",
+   "source_url_host": "scontent-sea5-1.xx.fbcdn.net"
+  },
+  {
+   "file": "photo-15.jpg",
+   "bytes": 24797,
+   "w": 414,
+   "h": 414,
+   "sha256": "a8613da1878fe83325bcc2c16b5a816615b243ca021ccd577d81bc8307755066",
+   "alt": "Fish and chips with fries and sauces on a white plate",
+   "source_url_host": "scontent-sea5-1.xx.fbcdn.net"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 27125,
+   "w": 414,
+   "h": 414,
+   "sha256": "fa249e687e74e8c8c44bce998577586bfea003070f1637e413d540bf0a046847",
+   "alt": "Riverside Bistro bar and dining room with string lights",
+   "source_url_host": "scontent-sea5-1.xx.fbcdn.net"
+  }
+ ],
+ "photos_available_on_listing": 23
+}

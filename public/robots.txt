@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /thanks
+Sitemap: https://riverside-bistro-sanford-me-demo.up.railway.app/sitemap.xml

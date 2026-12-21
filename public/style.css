@@ -1,0 +1,133 @@
+/* Riverside Bistro (Sanford ME) — template v2 build 2026-12-21
+   River-teal + sand + gold palette, Jamaican green accent. Hand-rolled, no frameworks. */
+:root {
+  --ink: #14302e;
+  --teal: #1d5652;
+  --teal-deep: #0f3533;
+  --sand: #f5edda;
+  --cream: #fbf6ea;
+  --gold: #c99a3c;
+  --gold-soft: #e8d5a8;
+  --green: #2e7d4f;
+  --line: #e0d4b8;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--sand);
+  color: var(--ink);
+  line-height: 1.55;
+  font-size: 17px;
+}
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.15; margin: 0 0 0.5em; }
+h1 { font-size: clamp(2rem, 5vw, 3.1rem); }
+h2 { font-size: clamp(1.5rem, 3.4vw, 2.1rem); }
+h3 { font-size: 1.15rem; }
+a { color: var(--teal); }
+.wrap { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
+.skip {
+  position: absolute; left: -9999px; top: 0; background: var(--ink); color: #fff;
+  padding: 8px 14px; z-index: 99;
+}
+.skip:focus { left: 8px; }
+
+/* header */
+header.site { background: var(--teal-deep); color: var(--cream); }
+header.site .nav {
+  max-width: 1020px; margin: 0 auto; padding: 14px 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+}
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--cream); }
+.brand .mark { width: 44px; height: 44px; flex: 0 0 auto; }
+.brand b { display: block; font-family: Georgia, serif; font-size: 1.25rem; letter-spacing: 0.02em; }
+.brand small { display: block; color: var(--gold-soft); font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; }
+nav.links { display: flex; gap: 4px; flex-wrap: wrap; }
+nav.links a {
+  color: var(--cream); text-decoration: none; padding: 8px 12px; border-radius: 8px; font-size: 0.95rem;
+}
+nav.links a:hover, nav.links a:focus { background: rgba(255, 255, 255, 0.12); }
+nav.links a[aria-current="page"] { background: var(--gold); color: var(--ink); font-weight: 600; }
+
+/* hero */
+.hero {
+  background: linear-gradient(160deg, var(--teal-deep) 0%, var(--teal) 78%);
+  color: var(--cream); text-align: center; padding: 64px 20px 56px;
+}
+.hero .mark-big { width: 84px; height: 84px; margin-bottom: 18px; }
+.hero .lede { max-width: 640px; margin: 0 auto 14px; font-size: 1.15rem; color: #f2e9d2; }
+.tag {
+  display: inline-block; border: 1px solid var(--gold); color: var(--gold-soft);
+  border-radius: 999px; padding: 3px 12px; font-size: 0.82rem; letter-spacing: 0.04em; margin: 3px;
+}
+.btn {
+  display: inline-block; text-decoration: none; border-radius: 10px; padding: 12px 22px;
+  font-weight: 700; margin: 6px 4px 0;
+}
+.btn.gold { background: var(--gold); color: var(--ink); }
+.btn.ghost { border: 2px solid var(--cream); color: var(--cream); }
+.btn.solid { background: var(--teal); color: var(--cream); }
+
+/* hours strip */
+.hours-strip { background: var(--gold); color: var(--ink); text-align: center; padding: 10px 16px; font-weight: 600; }
+
+/* bands + cards */
+.band { padding: 52px 0; }
+.band.alt { background: var(--cream); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 22px; }
+.card {
+  background: var(--cream); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+}
+.band.alt .card { background: var(--sand); }
+.card h3 { color: var(--teal-deep); }
+.card.gold { border-top: 4px solid var(--gold); }
+.card.green { border-top: 4px solid var(--green); }
+.note {
+  margin-top: 22px; padding: 12px 16px; border-left: 4px solid var(--gold);
+  background: rgba(201, 154, 60, 0.12); border-radius: 0 10px 10px 0; font-size: 0.95rem;
+}
+
+/* list pages */
+.page-head { background: var(--teal-deep); color: var(--cream); padding: 44px 20px; text-align: center; }
+.page-head p { max-width: 620px; margin: 8px auto 0; color: #eee3c8; }
+.prose { max-width: 720px; margin: 0 auto; padding: 40px 20px 56px; }
+.prose p { margin: 0 0 1em; }
+.prose ul { padding-left: 22px; }
+.prose li { margin-bottom: 8px; }
+
+/* faq */
+.faq q { font-weight: 700; font-family: Georgia, serif; }
+.faq .q { margin-top: 26px; color: var(--teal-deep); }
+.faq .a { margin: 6px 0 0; }
+
+/* forms */
+.cform { background: var(--cream); border: 1px solid var(--line); border-radius: 14px; padding: 22px; margin-top: 18px; }
+.cform label { display: block; font-weight: 600; margin: 12px 0 4px; font-size: 0.95rem; }
+.cform input, .cform select, .cform textarea {
+  width: 100%; padding: 10px 12px; border: 1px solid #cbbd9d; border-radius: 8px;
+  font: inherit; background: #fff;
+}
+.cform textarea { min-height: 110px; resize: vertical; }
+.cform .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 560px) { .cform .row { grid-template-columns: 1fr; } }
+.cform button {
+  margin-top: 16px; background: var(--teal); color: #fff; border: 0; border-radius: 10px;
+  padding: 12px 24px; font-weight: 700; font-size: 1rem; cursor: pointer;
+}
+.cform button:hover { background: var(--teal-deep); }
+
+/* map */
+.map-box { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); margin-top: 18px; }
+.map-box iframe { display: block; width: 100%; height: 340px; border: 0; }
+
+/* contact strip */
+.contact-lines { font-size: 1.05rem; }
+.contact-lines b { color: var(--teal-deep); }
+
+/* footer */
+footer.site { background: var(--teal-deep); color: #d8ceb2; margin-top: 40px; }
+footer.site .inner { max-width: 1020px; margin: 0 auto; padding: 26px 20px; text-align: center; font-size: 0.92rem; }
+footer.site b { color: var(--cream); }
+footer.site a { color: var(--gold-soft); text-decoration: none; margin: 0 3px; }
+footer.site a:hover { text-decoration: underline; }

@@ -1,0 +1,10 @@
+{
+  "name": "riverside-bistro-sanford-me",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Riverside Bistro (Sanford ME) demo site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
